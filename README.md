@@ -2,7 +2,7 @@
 
 My personal project: an AI editing skill that changes one thing in a photo or video clip and keeps everything else the same. It can also colour grade the whole shot with one of ten cinematic palettes.
 
-The full workflow is in [`skill/miracle-sidhi.md`](skill/miracle-sidhi.md). The eight runs in this repo are all colour grades.
+The full workflow is in [`miracle-sidhi.md`](miracle-sidhi.md). The eight runs in this repo are all colour grades.
 
 ## What it can do
 
@@ -48,7 +48,7 @@ The skill is a single Markdown file of instructions for an AI agent. The agent n
 <details>
 <summary>See the palette cards</summary>
 
-![Example look of each palette](docs/palettes.jpg)
+![Example look of each palette](palettes.jpg)
 
 </details>
 
@@ -58,14 +58,14 @@ The original is on the left and the graded version is on the right.
 
 | Run | Type | Result |
 |---|---|---|
-| [Diner portrait, Neon Night](runs/01_diner_neon_night) | Photo | <img src="docs/01.jpg" width="420" alt="Diner portrait before and after"> |
-| [Wheat field walk, Golden Hour Travel](runs/02_golden_hour_travel_video) | Video | <img src="docs/02.jpg" width="420" alt="Wheat field before and after"> |
-| [Hazy beach, preview test](runs/03_hazy_beach_photo) | Photo | <img src="docs/03.jpg" width="420" alt="Hazy beach before and after"> |
-| [Beach photo, colour look](runs/04_beach_photo_look) | Photo | <img src="docs/04.jpg" width="420" alt="Beach photo before and after"> |
-| [Wheat field walk, matched to a beach reference](runs/05_beach_reference_match) | Video | <img src="docs/05.jpg" width="420" alt="Wheat field matched to a beach reference, before and after"> |
-| [Hill clip with people, Travel Reel](runs/06_hill_people_travel_reel) | Video | <img src="docs/06.jpg" width="420" alt="Hill clip in Travel Reel, before and after"> |
-| [Hill clip, Teal & Orange](runs/07_hill_teal_orange) | Video | <img src="docs/07.jpg" width="420" alt="Hill clip in Teal and Orange, before and after"> |
-| [Beach sunset, colour look](runs/08_beach_sunset_photo) | Photo | <img src="docs/08.jpg" width="420" alt="Beach sunset before and after"> |
+| [Diner portrait, Neon Night](runs/01_diner_neon_night) | Photo | <img src="01.jpg" width="420" alt="Diner portrait before and after"> |
+| [Wheat field walk, Golden Hour Travel](runs/02_golden_hour_travel_video) | Video | <img src="02.jpg" width="420" alt="Wheat field before and after"> |
+| [Hazy beach, preview test](runs/03_hazy_beach_photo) | Photo | <img src="03.jpg" width="420" alt="Hazy beach before and after"> |
+| [Beach photo, colour look](runs/04_beach_photo_look) | Photo | <img src="04.jpg" width="420" alt="Beach photo before and after"> |
+| [Wheat field walk, matched to a beach reference](runs/05_beach_reference_match) | Video | <img src="05.jpg" width="420" alt="Wheat field matched to a beach reference, before and after"> |
+| [Hill clip with people, Travel Reel](runs/06_hill_people_travel_reel) | Video | <img src="06.jpg" width="420" alt="Hill clip in Travel Reel, before and after"> |
+| [Hill clip, Teal & Orange](runs/07_hill_teal_orange) | Video | <img src="07.jpg" width="420" alt="Hill clip in Teal and Orange, before and after"> |
+| [Beach sunset, colour look](runs/08_beach_sunset_photo) | Photo | <img src="08.jpg" width="420" alt="Beach sunset before and after"> |
 
 ## View the gallery
 
@@ -74,9 +74,9 @@ Download or clone the repo and open `index.html` in a browser. Photos have a dra
 ## Folder layout
 
 ```
-skill/               the Miracle Edit skill file
+miracle-sidhi.md     the Miracle Edit skill file
 index.html           before/after gallery
-docs/                thumbnails used in this README
+*.jpg                images used in this README
 runs/<run name>/
   before/            original photo or clip
   after/             graded result
