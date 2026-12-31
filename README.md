@@ -1,23 +1,23 @@
-# Miracle Edit
+# Color Grading Workflow
 
-My personal project: an AI editing skill that changes one thing in a photo or video clip and keeps everything else the same. It can also colour grade the whole shot with one of ten cinematic palettes.
+My personal project: an AI editing skill that changes one thing in a photo or video clip and keeps everything else the same. It can also color grade the whole shot with one of ten cinematic palettes.
 
-The full workflow is in [`miracle-sidhi.md`](miracle-sidhi.md). The eight runs in this repo are all colour grades.
+The full workflow is in [`color-grading-workflow.md`](color-grading-workflow.md). The eight runs in this repo are all color grades.
 
 ## What it can do
 
 | Edit | What changes |
 |---|---|
-| Recolour | The colour of one object, keeping its texture and shading |
+| Recolor | The color of one object, keeping its texture and shading |
 | Swap | One object for another |
 | Remove | An object, with its shadow and reflection |
 | Background | Everything behind the people and foreground |
-| Light | Brightness, warmth, colour or direction of the light |
-| Look | A colour grade of the whole photo or clip |
+| Light | Brightness, warmth, color or direction of the light |
+| Look | A color grade of the whole photo or clip |
 
 ## How it works
 
-1. **Input:** type `/miracle-sidhi` with one still image or one clip of 4 to 30 seconds, and say what to change. A reference image is optional.
+1. **Input:** type `/color-grading-workflow` with one still image or one clip of 4 to 30 seconds, and say what to change. A reference image is optional.
 2. **Read:** the skill checks the scene, the light and the target, then chooses the edit type.
 3. **Mask:** for object edits, only the part that changes is masked. A look covers the whole frame.
 4. **Change:** simple edits run in the sandbox. A video model is used only when needed, and only the changed area is placed back over the original frames.
@@ -37,7 +37,7 @@ The skill is a single Markdown file of instructions for an AI agent. The agent n
 | 1 | Teal & Orange | Warm skin, cool shadows, blockbuster look | Action, drama, people outdoors, city |
 | 2 | Bleach Bypass | Silvery, harsh and gritty | War, sport, crime, rough streets |
 | 3 | Golden Hour Travel | Warm golden sunlight, glowing skin, soft teal shadows | Travel, landscapes, nature, beaches, sunsets |
-| 4 | Travel Reel | Teal skies, lush yellow-green land, crisp punchy colour | Daytime travel, mountains, forests, lakes, road trips |
+| 4 | Travel Reel | Teal skies, lush yellow-green land, crisp punchy color | Daytime travel, mountains, forests, lakes, road trips |
 | 5 | Blue Sunset | Cool blue dusk with a warm glowing sun | Evening beaches, city skylines at dusk, calm or romantic endings |
 | 6 | Moody Noir | Dark, quiet and mysterious | Low-light interiors, night talks, suspense |
 | 7 | Pastel Dream | Soft, airy and dreamy | Weddings, babies, flowers, food, fashion |
@@ -61,11 +61,11 @@ The original is on the left and the graded version is on the right.
 | [Diner portrait, Neon Night](runs/01_diner_neon_night) | Photo | <img src="01.jpg" width="420" alt="Diner portrait before and after"> |
 | [Wheat field walk, Golden Hour Travel](runs/02_golden_hour_travel_video) | Video | <img src="02.jpg" width="420" alt="Wheat field before and after"> |
 | [Hazy beach, preview test](runs/03_hazy_beach_photo) | Photo | <img src="03.jpg" width="420" alt="Hazy beach before and after"> |
-| [Beach photo, colour look](runs/04_beach_photo_look) | Photo | <img src="04.jpg" width="420" alt="Beach photo before and after"> |
+| [Beach photo, color look](runs/04_beach_photo_look) | Photo | <img src="04.jpg" width="420" alt="Beach photo before and after"> |
 | [Wheat field walk, matched to a beach reference](runs/05_beach_reference_match) | Video | <img src="05.jpg" width="420" alt="Wheat field matched to a beach reference, before and after"> |
 | [Hill clip with people, Travel Reel](runs/06_hill_people_travel_reel) | Video | <img src="06.jpg" width="420" alt="Hill clip in Travel Reel, before and after"> |
 | [Hill clip, Teal & Orange](runs/07_hill_teal_orange) | Video | <img src="07.jpg" width="420" alt="Hill clip in Teal and Orange, before and after"> |
-| [Beach sunset, colour look](runs/08_beach_sunset_photo) | Photo | <img src="08.jpg" width="420" alt="Beach sunset before and after"> |
+| [Beach sunset, color look](runs/08_beach_sunset_photo) | Photo | <img src="08.jpg" width="420" alt="Beach sunset before and after"> |
 
 ## View the gallery
 
@@ -74,7 +74,7 @@ Download or clone the repo and open `index.html` in a browser. Photos have a dra
 ## Folder layout
 
 ```
-miracle-sidhi.md     the Miracle Edit skill file
+color-grading-workflow.md     the Color Grading Workflow skill file
 index.html           before/after gallery
 *.jpg                images used in this README
 runs/<run name>/
